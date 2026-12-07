@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>True Advanced Chess</title>
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div id="app">
+<div class="top"><h1>♟ True Advanced Chess</h1><button id="adminOpen" class="adico" title="Admin panel" aria-label="Admin panel"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3v6c0 4.6-3.1 8.4-7.5 10-4.4-1.6-7.5-5.4-7.5-10v-6z"/><circle cx="12" cy="10" r="2.3"/><path d="M12 12.3v4M12 14.8h2.2"/></svg></button><button id="gear" class="g" aria-label="Settings">&#9881;&#xFE0E;</button></div>
+<div id="hud" class="hud"></div>
+<div id="tiers"></div>
+<div id="map"></div>
+<div id="game"><div id="gl"><div id="sd"></div><div id="st"></div><div id="ct" class="tray"></div><div id="bw" style="position:relative;width:var(--s);margin:0 auto"><div id="bd"></div><svg id="ar" viewBox="0 0 8 8"></svg></div>
+<div id="cb2" class="tray"></div><div id="ml"></div><div class="row"><button class="g" id="un">Undo</button><button class="g" id="rs">Resign</button><button class="g" id="back">Map</button></div>
+<p id="hint" style="font-size:13px;color:var(--stone2)">You play White. Pawns promote to the piece you pick.</p></div></div>
+</div>
+<div id="pp"><div><b>Promote your pawn</b><div class="pr"><button data-p="q">&#9819;&#xFE0E;</button><button data-p="r">&#9820;&#xFE0E;</button><button data-p="b">&#9821;&#xFE0E;</button><button data-p="n">&#9822;&#xFE0E;</button></div></div></div>
+<div id="ov"><div><h2 id="ot"></h2><p id="om"></p><button id="ob">Continue</button></div></div>
+<div id="adminModal"><div class="adbox">
+<div class="adhead"><div class="adlogo"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3v6c0 4.6-3.1 8.4-7.5 10-4.4-1.6-7.5-5.4-7.5-10v-6z"/><circle cx="12" cy="10" r="2.3"/><path d="M12 12.3v4M12 14.8h2.2"/></svg></div><div style="flex:1"><h2>Admin Panel</h2><small id="adminLvNow">Level 1</small></div><button id="adminClose" class="g" aria-label="Close">&#10005;</button></div>
+<div id="adminStatus" class="adst">Locked</div>
+<section id="adminLogin"><label for="adminCode">Access code</label><input id="adminCode" type="password" autocomplete="off" placeholder="Enter admin code"><button id="verifyAdminCode" class="adfull">Unlock</button></section>
+<section id="adminTools" style="display:none">
+<div class="adsec">Level</div>
+<div class="adrow"><input id="adminLevel" type="number" min="1" max="500" value="1" inputmode="numeric"><button id="setAdminLevel">Set level</button></div>
+<div class="adrow"><button id="adM10" class="g">&minus;10</button><button id="adP10" class="g">+10</button><button id="adMax" class="g">Max 500</button></div>
+<div class="adsec">Custom pieces</div>
+<button id="allPiecesBtn" class="adtog"><span>Get all custom pieces</span><b id="allPiecesState">OFF</b></button>
+<p class="adhint">When ON, every match starts with the Alien Pawn, Frozen Pawn, Hex King, Gotham&rsquo;s Rook and The Crown, whatever your level.</p>
+<div class="adsec">Progress</div>
+<button id="grantAdminPieces" class="adfull adgreen">Unlock everything (level 500 + all pieces)</button>
+<button id="resetAdminProgress" class="adfull g">Reset progress to level 1</button>
+<button id="adminLogout" class="adfull g">Lock admin panel</button>
+</section></div></div>
+<script src="js/images.js"></script>
+<script src="js/game.js"></script>
+</body></html>

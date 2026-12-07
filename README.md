@@ -1,6 +1,6 @@
 # ♟ True Advanced Chess
 
-A single-player browser chess game where you climb a ladder of levels (1–500), face tougher bots in each tier, and unlock custom pieces such as the Alien Pawn, Frozen Pawn, Hex King, Gotham's Rook and The Crown. No build step, no dependencies — it's plain HTML, CSS and JavaScript.
+A Chess Game Where You have 500+ Levels And You Can Obtain Custom pieces While Leveling up.
 
 ## Play
 
@@ -11,7 +11,7 @@ python3 -m http.server 8000
 # then visit http://localhost:8000
 ```
 
-You play White. Pawns promote to the piece you pick. Progress and settings are saved in your browser's `localStorage`.
+Progress and settings are saved in your browser's `localStorage`.
 
 ## Project structure
 
